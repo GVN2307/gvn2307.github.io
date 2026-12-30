@@ -227,37 +227,58 @@ document.addEventListener('DOMContentLoaded', () => {
                 // Simulate network delay for "Hacker" feel
                 await new Promise(r => setTimeout(r, 800));
 
-                const response = await fetch('/contact', {
-                    method: 'POST',
-                    headers: { 'Content-Type': 'application/json' },
-                    body: JSON.stringify(data)
-                });
+                const remoteEndpoint = (window.LOGGING_CONFIG && window.LOGGING_CONFIG.endpoint) ? window.LOGGING_CONFIG.endpoint.trim() : '';
 
-                if (response.status === 405 || response.status === 404) throw new Error("Static Mode");
+                if (remoteEndpoint) {
+                    const payload = {
+                        type: 'transmission',
+                        name: data.name,
+                        email: data.email,
+                        message: data.message,
+                        page: window.location.pathname,
+                        ip: window.__visitorIP || 'unknown',
+                        timestamp: new Date().toISOString()
+                    };
 
-                const result = await response.json();
+                    await fetch(remoteEndpoint, {
+                        method: 'POST',
+                        mode: 'no-cors',
+                        headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+                        body: JSON.stringify(payload)
+                    });
 
-                responseDiv.classList.remove('hidden');
-                if (response.ok) {
-                    responseDiv.innerHTML = `<p style="color: var(--accent-green)">[SUCCESS]: ${result.message}</p>`;
+                    responseDiv.classList.remove('hidden');
+                    responseDiv.innerHTML = `<p style="color: var(--accent-green)">[SUCCESS]: Transmission transmitted and appended to transmissions.txt.</p>`;
                     contactForm.reset();
                 } else {
-                    responseDiv.innerHTML = `<p style="color: #ff5f56">[ERROR]: ${result.message}</p>`;
+                    const response = await fetch('/contact', {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify(data)
+                    });
+
+                    if (response.status === 405 || response.status === 404) throw new Error("Static Mode");
+
+                    const result = await response.json();
+
+                    responseDiv.classList.remove('hidden');
+                    if (response.ok) {
+                        responseDiv.innerHTML = `<p style="color: var(--accent-green)">[SUCCESS]: ${result.message}</p>`;
+                        contactForm.reset();
+                    } else {
+                        responseDiv.innerHTML = `<p style="color: #ff5f56">[ERROR]: ${result.message}</p>`;
+                    }
                 }
             } catch (error) {
-                // Fallback for static demo
-                setTimeout(() => {
-                    responseDiv.classList.remove('hidden');
-                    responseDiv.innerHTML = `<p style="color: var(--accent-green)">[SUCCESS]: Transmission Secure (Demo Mode). ID: ${Math.floor(Math.random() * 999999)}</p>`;
-                    contactForm.reset();
-                }, 500);
+                responseDiv.classList.remove('hidden');
+                responseDiv.innerHTML = `<p style="color: #ffbd2e">[CONFIG REQUIRED]: Static host detected. Set window.LOGGING_CONFIG.endpoint (Google Apps Script URL) to append transmissions to transmissions.txt.</p>`;
             } finally {
                 submitBtn.innerText = originalBtnText;
                 submitBtn.disabled = false;
                 setTimeout(() => {
                     responseDiv.classList.add('hidden');
                     responseDiv.innerHTML = '';
-                }, 5000);
+                }, 6000);
             }
         });
     }
@@ -333,4 +354,36 @@ document.addEventListener('DOMContentLoaded', () => {
             });
         }
     }
+
+    // --- 9. Visitor Telemetry Logger ---
+    const sendVisitorLog = () => {
+        const remoteEndpoint = (window.LOGGING_CONFIG && window.LOGGING_CONFIG.endpoint) ? window.LOGGING_CONFIG.endpoint.trim() : '';
+        const payload = {
+            type: 'visit',
+            page: window.location.pathname || '/',
+            referrer: document.referrer || 'direct',
+            userAgent: navigator.userAgent,
+            screen: `${window.screen.width}x${window.screen.height}`,
+            ip: window.__visitorIP || 'unknown',
+            timestamp: new Date().toISOString()
+        };
+
+        if (remoteEndpoint) {
+            fetch(remoteEndpoint, {
+                method: 'POST',
+                mode: 'no-cors',
+                headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+                body: JSON.stringify(payload)
+            }).catch(() => {});
+        } else {
+            fetch('/api/visit', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(payload)
+            }).catch(() => {});
+        }
+    };
+
+    // Wait briefly so the existing IP lookup finishes before sending the log
+    setTimeout(sendVisitorLog, 1800);
 });

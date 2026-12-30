@@ -1,0 +1,3 @@
+# CyberPortfolio Visitor Logs
+# Format: [UTC Timestamp] IP=... | PAGE=... | REF=... | SCREEN=... | UA=...
+# ------------------------------------------------------------

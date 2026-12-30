@@ -1,13 +1,15 @@
 {
   "profile": {
     "name": "Veeranarayana Gorantla",
-    "title": "Computer Science Student | Web Application Security | Full Stack Developer",
-    "bio": "Highly driven Computer Science student with a strong background (8.0 CGPA) in software development and cybersecurity. Competent in Full Stack fundamentals and Web Application Security. Lifelong learner actively pursuing industry certifications and eager to contribute to fast-paced teams in development or security roles.",
+    "title": "DevSecOps & Application Security Engineer | Python & Cloud Security",
+    "bio": "DevSecOps and Application Security Engineer with proven expertise in log stream analytics, threat modeling, and automated DevSecOps pipelines. Team Finalist at Mitigata CyberForge. Proven engineering track record in building out-of-core log ingestion engines (DuckDB), automated MITRE ATT&CK attack path correlation, and hardened CI/CD security pipelines.",
     "avatar": "static/images/avatar.jpg",
     "social": {
       "linkedin": "https://www.linkedin.com/in/veeranarayanagorantla/",
-      "github": "https://github.com/GVN2307",
-      "email": "mailto:veeranarayana1gorantla@gmail.com"
+      "github": "https://gitlab.com/veeranarayana-group",
+      "email": "mailto:veeranarayana1gorantla@gmail.com",
+      "gitlab": "https://gitlab.com/veeranarayana-group",
+      "repo": "https://gitlab.com/veeranarayana-group/CyberPortfolio.git"
     }
   },
   "education": [
@@ -108,6 +110,88 @@
   },
   "projects": [
     {
+      "id": "attack_lens",
+      "title": "AttackLens",
+      "badge": "Mitigata CyberForge Finalist",
+      "description": "Large-scale security log stream analytics and attack path reconstruction engine developed for the Mitigata CyberForge finals (team finalist). Ingests 15–50 GB daily log streams with a strict 5 GB DuckDB memory ceiling, achieving a 78% reduction in multi-stage attack correlation time (MTTR) with 95.8% MITRE ATT&CK mapping accuracy across 5 distinct tactics. Features multi-container Docker isolation and automated Sigma rule compilation.",
+      "tech": [
+        "Python",
+        "Docker",
+        "Docker Compose",
+        "MITRE ATT&CK",
+        "DuckDB",
+        "Log Stream Analytics"
+      ],
+      "link": "https://gitlab.com/veeranarayana-group/AttackLens-Case-Study",
+      "command": "python -m attacklens.stream --source /var/log/syslog --buffer 50GB --mitre",
+      "output": "[+] Ingestion SLA: 10.7 GB in 142s (5GB RAM cap). 5 stealth attack paths reconstructed -> MITRE ATT&CK mapped (95.8% accuracy).",
+      "priority": "featured"
+    },
+    {
+      "id": "eventflow_oss",
+      "title": "EventFlow OSS",
+      "badge": "Open Source Contributor",
+      "description": "Open source distributed event broker and webhook dispatching pipeline. Contributed endpoint routing enhancements, reliability retries, and security payload validation to the open source repository.",
+      "tech": [
+        "Python",
+        "Event Streaming",
+        "Webhooks",
+        "GitLab OSS"
+      ],
+      "link": "https://gitlab.com/veeranarayana-group/EventFlow",
+      "command": "git log --author=\"Veeranarayana\" --oneline",
+      "output": "[+] Verified Commits: feat(webhook): add signature validation & retry backoff strategy",
+      "priority": "featured"
+    },
+    {
+      "id": "medtrack_oss",
+      "title": "MedTrack OSS",
+      "badge": "Open Source Contributor",
+      "description": "Open source healthcare record management and patient monitoring system. Contributed cross-platform mobile client features, secure token handling, and client-side data validation to improve patient record security.",
+      "tech": [
+        "Flutter",
+        "Dart",
+        "Mobile Security",
+        "GitLab OSS"
+      ],
+      "link": "https://gitlab.com/veeranarayana-group/MedTrack",
+      "command": "flutter test test/auth_security_test.dart",
+      "output": "[+] 12 tests passed: Auth token sanitization & local biometric vault verified.",
+      "priority": "featured"
+    },
+    {
+      "id": "notenest_oss",
+      "title": "NoteNest OSS",
+      "badge": "Open Source Contributor",
+      "description": "Collaborative markdown workspace with local encryption and synchronization. Contributed client-side sanitization to neutralize malicious payloads in markdown parsing.",
+      "tech": [
+        "TypeScript",
+        "React",
+        "Client Security",
+        "GitLab OSS"
+      ],
+      "link": "https://gitlab.com/veeranarayana-group/NoteNest",
+      "command": "npm test -- --grep \"XSS Sanitizer\"",
+      "output": "[+] All sanitization assertions passing: DOMPurify & Markdown parser secured.",
+      "priority": "featured"
+    },
+    {
+      "id": "walletwise_oss",
+      "title": "WalletWise OSS",
+      "badge": "Open Source Contributor",
+      "description": "Open-source personal expense ledger and transaction auditor. Contributed audit trail integrity checks and data export encryption safeguards.",
+      "tech": [
+        "Python",
+        "FastAPI",
+        "Data Integrity",
+        "GitLab OSS"
+      ],
+      "link": "https://gitlab.com/veeranarayana-group/WalletWise",
+      "command": "pytest tests/test_audit_ledger.py",
+      "output": "[+] Cryptographic transaction chain verified with zero tampering flags.",
+      "priority": "featured"
+    },
+    {
       "id": "news_analyzer",
       "title": "News Analyzer",
       "description": "A high-performance machine learning platform designed to analyze media data veracity, detect misinformation, and perform automated NLP evaluations on large-scale text inputs.",
@@ -117,7 +201,7 @@
         "Machine Learning",
         "APIs"
       ],
-      "link": "https://github.com/GVN2307/News-Analyzer",
+      "link": "https://gitlab.com/veeranarayana-group/News-Analyzer",
       "live_link": "https://news-analyzer7.netlify.app/",
       "command": "python analyze.py --url 'https://news-analyzer7.netlify.app'",
       "output": "[+] STATUS: ACTIVE | CREDIBILITY: 98% (AI SCROLL SCAN)",
@@ -133,7 +217,7 @@
         "Dart",
         "Firebase"
       ],
-      "link": "https://github.com/GVN2307/IndiaRuns",
+      "link": "https://gitlab.com/veeranarayana-group/IndiaRuns",
       "live_link": "https://indiworks.dpdns.org/",
       "command": "node tracker.js --domain 'indiworks.dpdns.org'",
       "output": "[+] ACTIVE ROUTE: RUNNERS IN PLAY | TELEMETRY SECURE",
@@ -149,7 +233,7 @@
         "Frontend",
         "Database"
       ],
-      "link": "https://github.com/GVN2307/Blood-Bank-Management-System",
+      "link": "https://gitlab.com/veeranarayana-group/Blood-Bank-Management-System",
       "command": "python db_connect.py --query 'blood_stock'",
       "output": "[+] MATCH FOUND: 3 UNITS TRANSMITTING ALERT",
       "priority": "featured"
@@ -164,7 +248,7 @@
         "Dart / Flutter",
         "API Integration"
       ],
-      "link": "https://github.com/GVN2307/Workafella-app",
+      "link": "https://gitlab.com/veeranarayana-group/Workafella-app",
       "live_link": "https://workafella.samriddhianveshana.com/login",
       "command": "curl -I 'https://workafella.samriddhianveshana.com/login'",
       "output": "[+] HTTP/1.1 200 OK | SPACE LOCKER CAPACITY: 82%",
@@ -174,14 +258,20 @@
     {
       "id": "evidence_synthesis",
       "title": "EvidenceSynthesis",
-      "description": "An ongoing platform to automate clinical and literature systematic reviews through intelligent data synthesis, extraction, and summarization pipelines.",
+      "badge": "Completed Project",
+      "description": "100% client-side literature review and evidence synthesis platform that transforms contradictory research papers into an interactive agreement map, contradiction matrix, evidence quality charts, and what-if sensitivity analysis. Supports hybrid LLM inference (local WebGPU via @mlc-ai/web-llm and cloud Gemini API) plus client-side PDF text extraction with Tesseract.js OCR fallback.",
       "tech": [
-        "Python",
-        "AI / RAG",
-        "Knowledge Extraction"
+        "Next.js",
+        "TypeScript",
+        "WebGPU / LLM",
+        "Gemini API",
+        "PDF.js / OCR",
+        "React Flow"
       ],
-      "link": "https://github.com/GVN2307/EvidenceSynthesis",
-      "priority": "ongoing"
+      "link": "https://gitlab.com/veeranarayana-group/EvidenceSynthesis",
+      "command": "npm run build && npm test",
+      "output": "[+] STATUS: COMPLETED | 100% client-side synthesis, zero server storage, agreement & contradiction graphs active.",
+      "priority": "featured"
     },
     {
       "id": "food_flow",
@@ -193,7 +283,7 @@
         "TypeScript",
         "Tailwind CSS"
       ],
-      "link": "https://github.com/GVN2307/FoodFlow",
+      "link": "https://gitlab.com/veeranarayana-group/FoodFlow",
       "priority": "ongoing"
     },
     {
@@ -205,7 +295,7 @@
         "Web Exploitation",
         "HTML Dash"
       ],
-      "link": "https://github.com/GVN2307/vulnerability-scanner",
+      "link": "https://gitlab.com/veeranarayana-group/vulnerability-scanner",
       "priority": "ongoing"
     },
     {
@@ -217,7 +307,7 @@
         "Endpoint Security",
         "Threat Detection"
       ],
-      "link": "https://github.com/GVN2307/RyzenShield",
+      "link": "https://gitlab.com/veeranarayana-group/RyzenShield",
       "priority": "ongoing"
     },
     {
@@ -229,7 +319,7 @@
         "Databases",
         "Log Auditing"
       ],
-      "link": "https://github.com/GVN2307/APL",
+      "link": "https://gitlab.com/veeranarayana-group/APL",
       "priority": "ongoing"
     },
     {
@@ -241,7 +331,7 @@
         "Fullstack",
         "Emergency Tech"
       ],
-      "link": "https://github.com/GVN2307/Crisiscoordination",
+      "link": "https://gitlab.com/veeranarayana-group/Crisiscoordination",
       "priority": "ongoing"
     }
   ],

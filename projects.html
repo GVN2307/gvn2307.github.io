@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Veeranarayana Gorantla | Cybersecurity Portfolio</title>
-    <meta name="description" content="Highly driven Computer Science student with a strong background (8.0 CGPA) in software development and cybersecurity. Competent in Full Stack fundamentals and Web Application Security. Lifelong learner actively pursuing industry certifications and eager to contribute to fast-paced teams in development or security roles.">
+    <meta name="description" content="DevSecOps and Application Security Engineer with proven expertise in log stream analytics, threat modeling, and automated DevSecOps pipelines. Team Finalist at Mitigata CyberForge. Proven engineering track record in building out-of-core log ingestion engines (DuckDB), automated MITRE ATT&amp;CK attack path correlation, and hardened CI/CD security pipelines.">
 
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -18,7 +18,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
     <!-- Custom CSS -->
-    <link rel="stylesheet" href="/static/css/style.css">
+    <link rel="stylesheet" href="/static/css/style.css?v=c522464ba1b29ee4">
 </head>
 
 <body>
@@ -73,7 +73,261 @@
                     <div class="card-header">
                         <i class="far fa-folder-open"></i>
                         <div class="project-links">
-                            <a href="https://github.com/GVN2307/News-Analyzer" target="_blank" title="GitHub Repository"><i class="fab fa-github"></i></a>
+                            <a href="https://gitlab.com/veeranarayana-group/AttackLens-Case-Study" target="_blank" title="GitHub Repository"><i class="fab fa-github"></i></a>
+                            <a href="#" class="details-link" title="Operation Details"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <h4>AttackLens</h4>
+                        
+                        <span class="project-badge">Mitigata CyberForge Finalist</span>
+                        
+                        <p>Large-scale security log stream analytics and attack path reconstruction engine developed for the Mitigata CyberForge finals (team finalist). Ingests 15–50 GB daily log streams with a strict 5 GB DuckDB memory ceiling, achieving a 78% reduction in multi-stage attack correlation time (MTTR) with 95.8% MITRE ATT&amp;CK mapping accuracy across 5 distinct tactics. Features multi-container Docker isolation and automated Sigma rule compilation.</p>
+                        
+                        
+                        <div class="mock-terminal">
+                            <div class="mock-terminal-bar">
+                                <span class="mock-terminal-dot red"></span>
+                                <span class="mock-terminal-dot yellow"></span>
+                                <span class="mock-terminal-dot green"></span>
+                                <span class="mock-terminal-title">attack_lens.exe</span>
+                            </div>
+                            <div class="mock-terminal-body">
+                                <pre><code><span class="terminal-prompt">>_</span> python -m attacklens.stream --source /var/log/syslog --buffer 50GB --mitre<br><span class="terminal-output">[+] Ingestion SLA: 10.7 GB in 142s (5GB RAM cap). 5 stealth attack paths reconstructed -&gt; MITRE ATT&amp;CK mapped (95.8% accuracy).</span></code></pre>
+                            </div>
+                        </div>
+                        
+                    </div>
+                    <div class="card-footer">
+                        <ul style="margin-bottom: 15px;">
+                            
+                            <li>Python</li>
+                            
+                            <li>Docker</li>
+                            
+                            <li>Docker Compose</li>
+                            
+                            <li>MITRE ATT&amp;CK</li>
+                            
+                            <li>DuckDB</li>
+                            
+                            <li>Log Stream Analytics</li>
+                            
+                        </ul>
+                        <div class="project-card-actions" style="display: flex; flex-wrap: wrap; gap: 10px;">
+                            <a href="https://gitlab.com/veeranarayana-group/AttackLens-Case-Study" target="_blank" class="repo-redirect-btn">
+                                Access Code <i class="fab fa-github"></i>
+                            </a>
+                            
+                        </div>
+                    </div>
+                </article>
+                
+                <article class="project-card">
+                    <div class="card-header">
+                        <i class="far fa-folder-open"></i>
+                        <div class="project-links">
+                            <a href="https://gitlab.com/veeranarayana-group/EventFlow" target="_blank" title="GitHub Repository"><i class="fab fa-github"></i></a>
+                            <a href="#" class="details-link" title="Operation Details"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <h4>EventFlow OSS</h4>
+                        
+                        <span class="project-badge">Open Source Contributor</span>
+                        
+                        <p>Open source distributed event broker and webhook dispatching pipeline. Contributed endpoint routing enhancements, reliability retries, and security payload validation to the open source repository.</p>
+                        
+                        
+                        <div class="mock-terminal">
+                            <div class="mock-terminal-bar">
+                                <span class="mock-terminal-dot red"></span>
+                                <span class="mock-terminal-dot yellow"></span>
+                                <span class="mock-terminal-dot green"></span>
+                                <span class="mock-terminal-title">eventflow_oss.exe</span>
+                            </div>
+                            <div class="mock-terminal-body">
+                                <pre><code><span class="terminal-prompt">>_</span> git log --author=&#34;Veeranarayana&#34; --oneline<br><span class="terminal-output">[+] Verified Commits: feat(webhook): add signature validation &amp; retry backoff strategy</span></code></pre>
+                            </div>
+                        </div>
+                        
+                    </div>
+                    <div class="card-footer">
+                        <ul style="margin-bottom: 15px;">
+                            
+                            <li>Python</li>
+                            
+                            <li>Event Streaming</li>
+                            
+                            <li>Webhooks</li>
+                            
+                            <li>GitLab OSS</li>
+                            
+                        </ul>
+                        <div class="project-card-actions" style="display: flex; flex-wrap: wrap; gap: 10px;">
+                            <a href="https://gitlab.com/veeranarayana-group/EventFlow" target="_blank" class="repo-redirect-btn">
+                                Access Code <i class="fab fa-github"></i>
+                            </a>
+                            
+                        </div>
+                    </div>
+                </article>
+                
+                <article class="project-card">
+                    <div class="card-header">
+                        <i class="far fa-folder-open"></i>
+                        <div class="project-links">
+                            <a href="https://gitlab.com/veeranarayana-group/MedTrack" target="_blank" title="GitHub Repository"><i class="fab fa-github"></i></a>
+                            <a href="#" class="details-link" title="Operation Details"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <h4>MedTrack OSS</h4>
+                        
+                        <span class="project-badge">Open Source Contributor</span>
+                        
+                        <p>Open source healthcare record management and patient monitoring system. Contributed cross-platform mobile client features, secure token handling, and client-side data validation to improve patient record security.</p>
+                        
+                        
+                        <div class="mock-terminal">
+                            <div class="mock-terminal-bar">
+                                <span class="mock-terminal-dot red"></span>
+                                <span class="mock-terminal-dot yellow"></span>
+                                <span class="mock-terminal-dot green"></span>
+                                <span class="mock-terminal-title">medtrack_oss.exe</span>
+                            </div>
+                            <div class="mock-terminal-body">
+                                <pre><code><span class="terminal-prompt">>_</span> flutter test test/auth_security_test.dart<br><span class="terminal-output">[+] 12 tests passed: Auth token sanitization &amp; local biometric vault verified.</span></code></pre>
+                            </div>
+                        </div>
+                        
+                    </div>
+                    <div class="card-footer">
+                        <ul style="margin-bottom: 15px;">
+                            
+                            <li>Flutter</li>
+                            
+                            <li>Dart</li>
+                            
+                            <li>Mobile Security</li>
+                            
+                            <li>GitLab OSS</li>
+                            
+                        </ul>
+                        <div class="project-card-actions" style="display: flex; flex-wrap: wrap; gap: 10px;">
+                            <a href="https://gitlab.com/veeranarayana-group/MedTrack" target="_blank" class="repo-redirect-btn">
+                                Access Code <i class="fab fa-github"></i>
+                            </a>
+                            
+                        </div>
+                    </div>
+                </article>
+                
+                <article class="project-card">
+                    <div class="card-header">
+                        <i class="far fa-folder-open"></i>
+                        <div class="project-links">
+                            <a href="https://gitlab.com/veeranarayana-group/NoteNest" target="_blank" title="GitHub Repository"><i class="fab fa-github"></i></a>
+                            <a href="#" class="details-link" title="Operation Details"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <h4>NoteNest OSS</h4>
+                        
+                        <span class="project-badge">Open Source Contributor</span>
+                        
+                        <p>Collaborative markdown workspace with local encryption and synchronization. Contributed client-side sanitization to neutralize malicious payloads in markdown parsing.</p>
+                        
+                        
+                        <div class="mock-terminal">
+                            <div class="mock-terminal-bar">
+                                <span class="mock-terminal-dot red"></span>
+                                <span class="mock-terminal-dot yellow"></span>
+                                <span class="mock-terminal-dot green"></span>
+                                <span class="mock-terminal-title">notenest_oss.exe</span>
+                            </div>
+                            <div class="mock-terminal-body">
+                                <pre><code><span class="terminal-prompt">>_</span> npm test -- --grep &#34;XSS Sanitizer&#34;<br><span class="terminal-output">[+] All sanitization assertions passing: DOMPurify &amp; Markdown parser secured.</span></code></pre>
+                            </div>
+                        </div>
+                        
+                    </div>
+                    <div class="card-footer">
+                        <ul style="margin-bottom: 15px;">
+                            
+                            <li>TypeScript</li>
+                            
+                            <li>React</li>
+                            
+                            <li>Client Security</li>
+                            
+                            <li>GitLab OSS</li>
+                            
+                        </ul>
+                        <div class="project-card-actions" style="display: flex; flex-wrap: wrap; gap: 10px;">
+                            <a href="https://gitlab.com/veeranarayana-group/NoteNest" target="_blank" class="repo-redirect-btn">
+                                Access Code <i class="fab fa-github"></i>
+                            </a>
+                            
+                        </div>
+                    </div>
+                </article>
+                
+                <article class="project-card">
+                    <div class="card-header">
+                        <i class="far fa-folder-open"></i>
+                        <div class="project-links">
+                            <a href="https://gitlab.com/veeranarayana-group/WalletWise" target="_blank" title="GitHub Repository"><i class="fab fa-github"></i></a>
+                            <a href="#" class="details-link" title="Operation Details"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <h4>WalletWise OSS</h4>
+                        
+                        <span class="project-badge">Open Source Contributor</span>
+                        
+                        <p>Open-source personal expense ledger and transaction auditor. Contributed audit trail integrity checks and data export encryption safeguards.</p>
+                        
+                        
+                        <div class="mock-terminal">
+                            <div class="mock-terminal-bar">
+                                <span class="mock-terminal-dot red"></span>
+                                <span class="mock-terminal-dot yellow"></span>
+                                <span class="mock-terminal-dot green"></span>
+                                <span class="mock-terminal-title">walletwise_oss.exe</span>
+                            </div>
+                            <div class="mock-terminal-body">
+                                <pre><code><span class="terminal-prompt">>_</span> pytest tests/test_audit_ledger.py<br><span class="terminal-output">[+] Cryptographic transaction chain verified with zero tampering flags.</span></code></pre>
+                            </div>
+                        </div>
+                        
+                    </div>
+                    <div class="card-footer">
+                        <ul style="margin-bottom: 15px;">
+                            
+                            <li>Python</li>
+                            
+                            <li>FastAPI</li>
+                            
+                            <li>Data Integrity</li>
+                            
+                            <li>GitLab OSS</li>
+                            
+                        </ul>
+                        <div class="project-card-actions" style="display: flex; flex-wrap: wrap; gap: 10px;">
+                            <a href="https://gitlab.com/veeranarayana-group/WalletWise" target="_blank" class="repo-redirect-btn">
+                                Access Code <i class="fab fa-github"></i>
+                            </a>
+                            
+                        </div>
+                    </div>
+                </article>
+                
+                <article class="project-card">
+                    <div class="card-header">
+                        <i class="far fa-folder-open"></i>
+                        <div class="project-links">
+                            <a href="https://gitlab.com/veeranarayana-group/News-Analyzer" target="_blank" title="GitHub Repository"><i class="fab fa-github"></i></a>
                             <a href="#" class="details-link" title="Operation Details"><i class="fas fa-external-link-alt"></i></a>
                         </div>
                     </div>
@@ -109,7 +363,7 @@
                             
                         </ul>
                         <div class="project-card-actions" style="display: flex; flex-wrap: wrap; gap: 10px;">
-                            <a href="https://github.com/GVN2307/News-Analyzer" target="_blank" class="repo-redirect-btn">
+                            <a href="https://gitlab.com/veeranarayana-group/News-Analyzer" target="_blank" class="repo-redirect-btn">
                                 Access Code <i class="fab fa-github"></i>
                             </a>
                             
@@ -125,7 +379,7 @@
                     <div class="card-header">
                         <i class="far fa-folder-open"></i>
                         <div class="project-links">
-                            <a href="https://github.com/GVN2307/IndiaRuns" target="_blank" title="GitHub Repository"><i class="fab fa-github"></i></a>
+                            <a href="https://gitlab.com/veeranarayana-group/IndiaRuns" target="_blank" title="GitHub Repository"><i class="fab fa-github"></i></a>
                             <a href="#" class="details-link" title="Operation Details"><i class="fas fa-external-link-alt"></i></a>
                         </div>
                     </div>
@@ -161,7 +415,7 @@
                             
                         </ul>
                         <div class="project-card-actions" style="display: flex; flex-wrap: wrap; gap: 10px;">
-                            <a href="https://github.com/GVN2307/IndiaRuns" target="_blank" class="repo-redirect-btn">
+                            <a href="https://gitlab.com/veeranarayana-group/IndiaRuns" target="_blank" class="repo-redirect-btn">
                                 Access Code <i class="fab fa-github"></i>
                             </a>
                             
@@ -177,7 +431,7 @@
                     <div class="card-header">
                         <i class="far fa-folder-open"></i>
                         <div class="project-links">
-                            <a href="https://github.com/GVN2307/Blood-Bank-Management-System" target="_blank" title="GitHub Repository"><i class="fab fa-github"></i></a>
+                            <a href="https://gitlab.com/veeranarayana-group/Blood-Bank-Management-System" target="_blank" title="GitHub Repository"><i class="fab fa-github"></i></a>
                             <a href="#" class="details-link" title="Operation Details"><i class="fas fa-external-link-alt"></i></a>
                         </div>
                     </div>
@@ -213,7 +467,7 @@
                             
                         </ul>
                         <div class="project-card-actions" style="display: flex; flex-wrap: wrap; gap: 10px;">
-                            <a href="https://github.com/GVN2307/Blood-Bank-Management-System" target="_blank" class="repo-redirect-btn">
+                            <a href="https://gitlab.com/veeranarayana-group/Blood-Bank-Management-System" target="_blank" class="repo-redirect-btn">
                                 Access Code <i class="fab fa-github"></i>
                             </a>
                             
@@ -225,7 +479,7 @@
                     <div class="card-header">
                         <i class="far fa-folder-open"></i>
                         <div class="project-links">
-                            <a href="https://github.com/GVN2307/Workafella-app" target="_blank" title="GitHub Repository"><i class="fab fa-github"></i></a>
+                            <a href="https://gitlab.com/veeranarayana-group/Workafella-app" target="_blank" title="GitHub Repository"><i class="fab fa-github"></i></a>
                             <a href="#" class="details-link" title="Operation Details"><i class="fas fa-external-link-alt"></i></a>
                         </div>
                     </div>
@@ -263,12 +517,66 @@
                             
                         </ul>
                         <div class="project-card-actions" style="display: flex; flex-wrap: wrap; gap: 10px;">
-                            <a href="https://github.com/GVN2307/Workafella-app" target="_blank" class="repo-redirect-btn">
+                            <a href="https://gitlab.com/veeranarayana-group/Workafella-app" target="_blank" class="repo-redirect-btn">
                                 Access Code <i class="fab fa-github"></i>
                             </a>
                             
                             <a href="https://workafella.samriddhianveshana.com/login" target="_blank" class="repo-redirect-btn live-btn">
                                 Live Demo <i class="fas fa-external-link-alt"></i>
+                            </a>
+                            
+                        </div>
+                    </div>
+                </article>
+                
+                <article class="project-card">
+                    <div class="card-header">
+                        <i class="far fa-folder-open"></i>
+                        <div class="project-links">
+                            <a href="https://gitlab.com/veeranarayana-group/EvidenceSynthesis" target="_blank" title="GitHub Repository"><i class="fab fa-github"></i></a>
+                            <a href="#" class="details-link" title="Operation Details"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <h4>EvidenceSynthesis</h4>
+                        
+                        <span class="project-badge">Completed Project</span>
+                        
+                        <p>100% client-side literature review and evidence synthesis platform that transforms contradictory research papers into an interactive agreement map, contradiction matrix, evidence quality charts, and what-if sensitivity analysis. Supports hybrid LLM inference (local WebGPU via @mlc-ai/web-llm and cloud Gemini API) plus client-side PDF text extraction with Tesseract.js OCR fallback.</p>
+                        
+                        
+                        <div class="mock-terminal">
+                            <div class="mock-terminal-bar">
+                                <span class="mock-terminal-dot red"></span>
+                                <span class="mock-terminal-dot yellow"></span>
+                                <span class="mock-terminal-dot green"></span>
+                                <span class="mock-terminal-title">evidence_synthesis.exe</span>
+                            </div>
+                            <div class="mock-terminal-body">
+                                <pre><code><span class="terminal-prompt">>_</span> npm run build &amp;&amp; npm test<br><span class="terminal-output">[+] STATUS: COMPLETED | 100% client-side synthesis, zero server storage, agreement &amp; contradiction graphs active.</span></code></pre>
+                            </div>
+                        </div>
+                        
+                    </div>
+                    <div class="card-footer">
+                        <ul style="margin-bottom: 15px;">
+                            
+                            <li>Next.js</li>
+                            
+                            <li>TypeScript</li>
+                            
+                            <li>WebGPU / LLM</li>
+                            
+                            <li>Gemini API</li>
+                            
+                            <li>PDF.js / OCR</li>
+                            
+                            <li>React Flow</li>
+                            
+                        </ul>
+                        <div class="project-card-actions" style="display: flex; flex-wrap: wrap; gap: 10px;">
+                            <a href="https://gitlab.com/veeranarayana-group/EvidenceSynthesis" target="_blank" class="repo-redirect-btn">
+                                Access Code <i class="fab fa-github"></i>
                             </a>
                             
                         </div>
@@ -287,39 +595,7 @@
                     <div class="card-header">
                         <i class="far fa-folder-open"></i>
                         <div class="project-links">
-                            <a href="https://github.com/GVN2307/EvidenceSynthesis" target="_blank" title="GitHub Repository"><i class="fab fa-github"></i></a>
-                            <a href="#" class="details-link" title="Operation Details"><i class="fas fa-external-link-alt"></i></a>
-                        </div>
-                    </div>
-                    <div class="card-body">
-                        <h4>EvidenceSynthesis</h4>
-                        <span class="project-badge status-badge"><i class="fas fa-sync fa-spin"></i> Sprint Active</span>
-                        <p>An ongoing platform to automate clinical and literature systematic reviews through intelligent data synthesis, extraction, and summarization pipelines.</p>
-                    </div>
-                    <div class="card-footer">
-                        <ul style="margin-bottom: 15px;">
-                            
-                            <li>Python</li>
-                            
-                            <li>AI / RAG</li>
-                            
-                            <li>Knowledge Extraction</li>
-                            
-                        </ul>
-                        <div class="project-card-actions" style="display: flex; flex-wrap: wrap; gap: 10px;">
-                            <a href="https://github.com/GVN2307/EvidenceSynthesis" target="_blank" class="repo-redirect-btn">
-                                Access Code <i class="fab fa-github"></i>
-                            </a>
-                            
-                        </div>
-                    </div>
-                </article>
-                
-                <article class="project-card ongoing-card">
-                    <div class="card-header">
-                        <i class="far fa-folder-open"></i>
-                        <div class="project-links">
-                            <a href="https://github.com/GVN2307/FoodFlow" target="_blank" title="GitHub Repository"><i class="fab fa-github"></i></a>
+                            <a href="https://gitlab.com/veeranarayana-group/FoodFlow" target="_blank" title="GitHub Repository"><i class="fab fa-github"></i></a>
                             <a href="#" class="details-link" title="Operation Details"><i class="fas fa-external-link-alt"></i></a>
                         </div>
                     </div>
@@ -341,7 +617,7 @@
                             
                         </ul>
                         <div class="project-card-actions" style="display: flex; flex-wrap: wrap; gap: 10px;">
-                            <a href="https://github.com/GVN2307/FoodFlow" target="_blank" class="repo-redirect-btn">
+                            <a href="https://gitlab.com/veeranarayana-group/FoodFlow" target="_blank" class="repo-redirect-btn">
                                 Access Code <i class="fab fa-github"></i>
                             </a>
                             
@@ -353,7 +629,7 @@
                     <div class="card-header">
                         <i class="far fa-folder-open"></i>
                         <div class="project-links">
-                            <a href="https://github.com/GVN2307/vulnerability-scanner" target="_blank" title="GitHub Repository"><i class="fab fa-github"></i></a>
+                            <a href="https://gitlab.com/veeranarayana-group/vulnerability-scanner" target="_blank" title="GitHub Repository"><i class="fab fa-github"></i></a>
                             <a href="#" class="details-link" title="Operation Details"><i class="fas fa-external-link-alt"></i></a>
                         </div>
                     </div>
@@ -373,7 +649,7 @@
                             
                         </ul>
                         <div class="project-card-actions" style="display: flex; flex-wrap: wrap; gap: 10px;">
-                            <a href="https://github.com/GVN2307/vulnerability-scanner" target="_blank" class="repo-redirect-btn">
+                            <a href="https://gitlab.com/veeranarayana-group/vulnerability-scanner" target="_blank" class="repo-redirect-btn">
                                 Access Code <i class="fab fa-github"></i>
                             </a>
                             
@@ -385,7 +661,7 @@
                     <div class="card-header">
                         <i class="far fa-folder-open"></i>
                         <div class="project-links">
-                            <a href="https://github.com/GVN2307/RyzenShield" target="_blank" title="GitHub Repository"><i class="fab fa-github"></i></a>
+                            <a href="https://gitlab.com/veeranarayana-group/RyzenShield" target="_blank" title="GitHub Repository"><i class="fab fa-github"></i></a>
                             <a href="#" class="details-link" title="Operation Details"><i class="fas fa-external-link-alt"></i></a>
                         </div>
                     </div>
@@ -405,7 +681,7 @@
                             
                         </ul>
                         <div class="project-card-actions" style="display: flex; flex-wrap: wrap; gap: 10px;">
-                            <a href="https://github.com/GVN2307/RyzenShield" target="_blank" class="repo-redirect-btn">
+                            <a href="https://gitlab.com/veeranarayana-group/RyzenShield" target="_blank" class="repo-redirect-btn">
                                 Access Code <i class="fab fa-github"></i>
                             </a>
                             
@@ -417,7 +693,7 @@
                     <div class="card-header">
                         <i class="far fa-folder-open"></i>
                         <div class="project-links">
-                            <a href="https://github.com/GVN2307/APL" target="_blank" title="GitHub Repository"><i class="fab fa-github"></i></a>
+                            <a href="https://gitlab.com/veeranarayana-group/APL" target="_blank" title="GitHub Repository"><i class="fab fa-github"></i></a>
                             <a href="#" class="details-link" title="Operation Details"><i class="fas fa-external-link-alt"></i></a>
                         </div>
                     </div>
@@ -437,7 +713,7 @@
                             
                         </ul>
                         <div class="project-card-actions" style="display: flex; flex-wrap: wrap; gap: 10px;">
-                            <a href="https://github.com/GVN2307/APL" target="_blank" class="repo-redirect-btn">
+                            <a href="https://gitlab.com/veeranarayana-group/APL" target="_blank" class="repo-redirect-btn">
                                 Access Code <i class="fab fa-github"></i>
                             </a>
                             
@@ -449,7 +725,7 @@
                     <div class="card-header">
                         <i class="far fa-folder-open"></i>
                         <div class="project-links">
-                            <a href="https://github.com/GVN2307/Crisiscoordination" target="_blank" title="GitHub Repository"><i class="fab fa-github"></i></a>
+                            <a href="https://gitlab.com/veeranarayana-group/Crisiscoordination" target="_blank" title="GitHub Repository"><i class="fab fa-github"></i></a>
                             <a href="#" class="details-link" title="Operation Details"><i class="fas fa-external-link-alt"></i></a>
                         </div>
                     </div>
@@ -469,7 +745,7 @@
                             
                         </ul>
                         <div class="project-card-actions" style="display: flex; flex-wrap: wrap; gap: 10px;">
-                            <a href="https://github.com/GVN2307/Crisiscoordination" target="_blank" class="repo-redirect-btn">
+                            <a href="https://gitlab.com/veeranarayana-group/Crisiscoordination" target="_blank" class="repo-redirect-btn">
                                 Access Code <i class="fab fa-github"></i>
                             </a>
                             
@@ -491,14 +767,20 @@
             </div>
             <div class="footer-right">
                 <div class="digital-signature">
-                    <p><i class="fas fa-fingerprint"></i> INTEGRITY CHECK: <span class="hash" id="integrity-hash">be06ccad0ce66d30</span></p>
-                    <p><i class="fas fa-clock"></i> LAST SCAN: <span class="timestamp">2026-07-31 14:27:30 UTC</span></p>
+                    <p><i class="fas fa-fingerprint"></i> INTEGRITY CHECK: <span class="hash" id="integrity-hash">c522464ba1b29ee4</span></p>
+                    <p><i class="fas fa-clock"></i> LAST SCAN: <span class="timestamp">2026-12-30 12:27:15 UTC</span></p>
                 </div>
             </div>
         </div>
     </footer>
 
     <script>
+    // Free zero-cost static logging endpoint (Google Apps Script Web App URL).
+    // Paste your deployed Web App URL below to log gvn2307.github.io visits & transmissions to .txt files in Google Drive.
+    window.LOGGING_CONFIG = {
+        endpoint: "https://script.google.com/macros/s/AKfycbyVtKefVk42Z6XAZPyUQH2x7wBbGhRMpTbeFrxQOqYpFvbeK-aooeZq8utr1SUBYk9n/exec"
+    };
+
     document.addEventListener('DOMContentLoaded', () => {
         const el = document.getElementById('integrity-hash');
         if (el) {
@@ -511,6 +793,7 @@
                     .then(data => {
                         const ip = data.ip || data.ip_addr || data.clientIp || data.query;
                         if (ip) {
+                            window.__visitorIP = ip;
                             el.textContent = 'IP: ' + ip;
                             return true;
                         }
@@ -543,7 +826,7 @@
         </div>
     </div>
 
-    <script src="/static/js/main.js"></script>
+    <script src="/static/js/main.js?v=c522464ba1b29ee4"></script>
 </body>
 
 </html>

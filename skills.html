@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Veeranarayana Gorantla | Cybersecurity Portfolio</title>
-    <meta name="description" content="Highly driven Computer Science student with a strong background (8.0 CGPA) in software development and cybersecurity. Competent in Full Stack fundamentals and Web Application Security. Lifelong learner actively pursuing industry certifications and eager to contribute to fast-paced teams in development or security roles.">
+    <meta name="description" content="DevSecOps and Application Security Engineer with proven expertise in log stream analytics, threat modeling, and automated DevSecOps pipelines. Team Finalist at Mitigata CyberForge. Proven engineering track record in building out-of-core log ingestion engines (DuckDB), automated MITRE ATT&amp;CK attack path correlation, and hardened CI/CD security pipelines.">
 
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -18,7 +18,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
     <!-- Custom CSS -->
-    <link rel="stylesheet" href="/static/css/style.css">
+    <link rel="stylesheet" href="/static/css/style.css?v=c522464ba1b29ee4">
 </head>
 
 <body>
@@ -255,14 +255,20 @@ function showSkillDetail(name, description, usage) {
             </div>
             <div class="footer-right">
                 <div class="digital-signature">
-                    <p><i class="fas fa-fingerprint"></i> INTEGRITY CHECK: <span class="hash" id="integrity-hash">be06ccad0ce66d30</span></p>
-                    <p><i class="fas fa-clock"></i> LAST SCAN: <span class="timestamp">2026-07-31 14:27:30 UTC</span></p>
+                    <p><i class="fas fa-fingerprint"></i> INTEGRITY CHECK: <span class="hash" id="integrity-hash">c522464ba1b29ee4</span></p>
+                    <p><i class="fas fa-clock"></i> LAST SCAN: <span class="timestamp">2026-12-30 12:27:15 UTC</span></p>
                 </div>
             </div>
         </div>
     </footer>
 
     <script>
+    // Free zero-cost static logging endpoint (Google Apps Script Web App URL).
+    // Paste your deployed Web App URL below to log gvn2307.github.io visits & transmissions to .txt files in Google Drive.
+    window.LOGGING_CONFIG = {
+        endpoint: "https://script.google.com/macros/s/AKfycbyVtKefVk42Z6XAZPyUQH2x7wBbGhRMpTbeFrxQOqYpFvbeK-aooeZq8utr1SUBYk9n/exec"
+    };
+
     document.addEventListener('DOMContentLoaded', () => {
         const el = document.getElementById('integrity-hash');
         if (el) {
@@ -275,6 +281,7 @@ function showSkillDetail(name, description, usage) {
                     .then(data => {
                         const ip = data.ip || data.ip_addr || data.clientIp || data.query;
                         if (ip) {
+                            window.__visitorIP = ip;
                             el.textContent = 'IP: ' + ip;
                             return true;
                         }
@@ -307,7 +314,7 @@ function showSkillDetail(name, description, usage) {
         </div>
     </div>
 
-    <script src="/static/js/main.js"></script>
+    <script src="/static/js/main.js?v=c522464ba1b29ee4"></script>
 </body>
 
 </html>
